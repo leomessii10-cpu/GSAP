@@ -1,0 +1,40 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+html ,body {
+     height: 100%;
+     width: 100%;
+}
+
+#cris{
+    height: 200px;
+    width: 200px;
+   background-image: url("https://assets.manutd.com/AssetPicker/images/0/0/10/126/687707/Legends-Profile_Cristiano-Ronaldo1523460877263.jpg");
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   overflow: hidden;
+   position: absolute;
+   top: 50%;
+   left: 60%;
+
+
+}
+
+#world{
+     height: 400px;
+    width: 300px;
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.gpvw94OtUSY1rusIhyVUTAHaJz?pid=Api&P=0&h=220");
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: contain;
+
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    overflow: hidden;
+   
+}
+                        
